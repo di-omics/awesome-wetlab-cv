@@ -6,7 +6,7 @@
 
 ## Why this list
 
-CV for autonomous wet labs is scattered: bio-image segmentation lives in one world, real-time detection in another, robotics in a third, and almost nothing connects them to *execution*. This list maps the field, biased toward what plugs into a real lab: eval-first pipelines, models you can compose (`detect -> track -> verify -> act`), and the tacit steps a protocol omits. Opinionated on purpose. ⭐ marks my picks for a lab that runs itself.
+CV for autonomous wet labs is scattered: bio-image segmentation lives in one world, real-time detection in another, robotics in a third, and almost nothing connects them to *execution*. This list maps the field, biased toward what plugs into a real lab: eval-first pipelines, models you can compose (`detect -> track -> verify -> act`), and the tacit steps a protocol omits. Opinionated on purpose. (pick) marks my picks for a lab that runs itself.
 
 Maintained by [Di Hu](https://github.com/di-omics).
 
@@ -25,13 +25,13 @@ Maintained by [Di Hu](https://github.com/di-omics).
 - [Contributing](#contributing)
 - [License](#license)
 
-> ⭐ = my pick: load-bearing for an eval-first autonomous-lab stack.
+> (pick) = my pick: load-bearing for an eval-first autonomous-lab stack.
 
 ## Foundation Models & Backbones
 
-- ⭐ [facebookresearch/sam2](https://github.com/facebookresearch/sam2) - Segment Anything 2: promptable image + **video** segmentation with memory; the tracking backbone for a lab scene. Apache-2.0.
+- (pick) [facebookresearch/sam2](https://github.com/facebookresearch/sam2) - Segment Anything 2: promptable image + **video** segmentation with memory; the tracking backbone for a lab scene. Apache-2.0.
 - [facebookresearch/segment-anything](https://github.com/facebookresearch/segment-anything) - the original SAM; still the cleanest promptable-mask baseline. Apache-2.0.
-- ⭐ [facebookresearch/dinov2](https://github.com/facebookresearch/dinov2) - self-supervised ViT features that transfer to microscopy without labels; strong frozen backbone for few-shot lab tasks. Apache-2.0.
+- (pick) [facebookresearch/dinov2](https://github.com/facebookresearch/dinov2) - self-supervised ViT features that transfer to microscopy without labels; strong frozen backbone for few-shot lab tasks. Apache-2.0.
 - [facebookresearch/dino](https://github.com/facebookresearch/dino) - the self-distillation method DINOv2 grew from; attention maps that segment for free. Apache-2.0.
 - [facebookresearch/detectron2](https://github.com/facebookresearch/detectron2) - batteries-included detection/segmentation framework; a solid harness when you need Mask R-CNN done right. Apache-2.0.
 - [IDEA-Research/GroundingDINO](https://github.com/IDEA-Research/GroundingDINO) - open-vocabulary detection from text prompts; point at "colony" or "meniscus" without a trained head. Apache-2.0.
@@ -41,7 +41,7 @@ Maintained by [Di Hu](https://github.com/di-omics).
 
 ## Real-Time Detection
 
-- ⭐ [roboflow/rf-detr](https://github.com/roboflow/rf-detr) - real-time DETR from Roboflow; transformer accuracy at YOLO speed, **Apache-2.0** (no AGPL strings). My default when detection ships into a product.
+- (pick) [roboflow/rf-detr](https://github.com/roboflow/rf-detr) - real-time DETR from Roboflow; transformer accuracy at YOLO speed, **Apache-2.0** (no AGPL strings). My default when detection ships into a product.
 - [lyuwenyu/RT-DETR](https://github.com/lyuwenyu/RT-DETR) - the original real-time DETR; end-to-end, NMS-free. Apache-2.0.
 - [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) - YOLO11 and friends; fastest path to a working detector, but **AGPL-3.0** - license-check before shipping.
 - [THU-MIG/yolov10](https://github.com/THU-MIG/yolov10) - NMS-free YOLO, lower latency. AGPL-3.0.
@@ -50,9 +50,9 @@ Maintained by [Di Hu](https://github.com/di-omics).
 
 ## Bio-Image Segmentation
 
-- ⭐ [MouseLand/cellpose](https://github.com/MouseLand/cellpose) - generalist cell/nucleus segmentation that works out-of-the-box across modalities; the wet-lab workhorse. BSD-3.
+- (pick) [MouseLand/cellpose](https://github.com/MouseLand/cellpose) - generalist cell/nucleus segmentation that works out-of-the-box across modalities; the wet-lab workhorse. BSD-3.
 - [stardist/stardist](https://github.com/stardist/stardist) - star-convex polygons for crowded nuclei; where Cellpose struggles on dense DAPI. BSD-3.
-- ⭐ [computational-cell-analytics/micro-sam](https://github.com/computational-cell-analytics/micro-sam) - SAM fine-tuned + interactive for microscopy; annotate and segment in napari. MIT.
+- (pick) [computational-cell-analytics/micro-sam](https://github.com/computational-cell-analytics/micro-sam) - SAM fine-tuned + interactive for microscopy; annotate and segment in napari. MIT.
 - [vanvalenlab/cellSAM](https://github.com/vanvalenlab/cellSAM) - a foundation model for universal cell segmentation. Apache-2.0.
 - [vanvalenlab/deepcell-tf](https://github.com/vanvalenlab/deepcell-tf) - DeepCell / Mesmer for tissue and whole-cell segmentation. Apache-2.0.
 - [constantinpape/torch-em](https://github.com/constantinpape/torch-em) - PyTorch training utilities purpose-built for bio-image segmentation (the engine under micro-sam). MIT.
@@ -60,8 +60,8 @@ Maintained by [Di Hu](https://github.com/di-omics).
 
 ## Cell & Object Tracking
 
-- ⭐ [royerlab/ultrack](https://github.com/royerlab/ultrack) - large-scale cell tracking via segmentation-hypothesis selection; scales to crowded, dividing populations. BSD-3.
-- ⭐ [weigertlab/trackastra](https://github.com/weigertlab/trackastra) - transformer-based cell tracking that links existing segmentations, no tuning. BSD-3.
+- (pick) [royerlab/ultrack](https://github.com/royerlab/ultrack) - large-scale cell tracking via segmentation-hypothesis selection; scales to crowded, dividing populations. BSD-3.
+- (pick) [weigertlab/trackastra](https://github.com/weigertlab/trackastra) - transformer-based cell tracking that links existing segmentations, no tuning. BSD-3.
 - [trackmate-sc/TrackMate](https://github.com/trackmate-sc/TrackMate) - the Fiji tracking standard; GUI + scriptable, huge ecosystem. GPL-3.0.
 - [quantumjot/btrack](https://github.com/quantumjot/btrack) - Bayesian multi-object tracking with lineage trees. MIT.
 - [soft-matter/trackpy](https://github.com/soft-matter/trackpy) - classic particle tracking (Crocker-Grier); still the right tool for beads and diffusing spots.
@@ -74,17 +74,17 @@ Maintained by [Di Hu](https://github.com/di-omics).
 
 ## Vision-Language-Action & Lab Robotics
 
-- ⭐ [huggingface/lerobot](https://github.com/huggingface/lerobot) - the open stack for real-world robot learning: datasets, policies, sim; where lab manipulation is converging. Apache-2.0.
+- (pick) [huggingface/lerobot](https://github.com/huggingface/lerobot) - the open stack for real-world robot learning: datasets, policies, sim; where lab manipulation is converging. Apache-2.0.
 - [openvla/openvla](https://github.com/openvla/openvla) - open 7B vision-language-action model; language + camera in, robot actions out. MIT.
-- [Physical-Intelligence/openpi](https://github.com/Physical-Intelligence/openpi) - open π0-family VLA policies for dexterous manipulation. Apache-2.0.
+- [Physical-Intelligence/openpi](https://github.com/Physical-Intelligence/openpi) - open pi0-family VLA policies for dexterous manipulation. Apache-2.0.
 - [google-deepmind/open_x_embodiment](https://github.com/google-deepmind/open_x_embodiment) - the cross-embodiment robot dataset + RT-X models; the ImageNet moment for robot data. Apache-2.0.
-- ⭐ [PyLabRobot/pylabrobot](https://github.com/PyLabRobot/pylabrobot) - hardware-agnostic Python for liquid handlers and lab devices; the execution layer CV should drive. MIT.
+- (pick) [PyLabRobot/pylabrobot](https://github.com/PyLabRobot/pylabrobot) - hardware-agnostic Python for liquid handlers and lab devices; the execution layer CV should drive. MIT.
 - [Opentrons/opentrons](https://github.com/Opentrons/opentrons) - open liquid-handling robots + Python protocol API. Apache-2.0.
 
 ## Eval, Annotation & Composition
 
-- ⭐ [roboflow/supervision](https://github.com/roboflow/supervision) - the glue: compose detect + segment + track + zones/line-counters into one pipeline. MIT.
-- ⭐ [voxel51/fiftyone](https://github.com/voxel51/fiftyone) - dataset + model **evaluation** you can see; find failure modes before they reach the bench. Apache-2.0.
+- (pick) [roboflow/supervision](https://github.com/roboflow/supervision) - the glue: compose detect + segment + track + zones/line-counters into one pipeline. MIT.
+- (pick) [voxel51/fiftyone](https://github.com/voxel51/fiftyone) - dataset + model **evaluation** you can see; find failure modes before they reach the bench. Apache-2.0.
 - [napari/napari](https://github.com/napari/napari) - n-dimensional image viewer; the annotation + inspection hub for microscopy in Python. BSD-3.
 - [HumanSignal/label-studio](https://github.com/HumanSignal/label-studio) - flexible multi-type annotation for building lab-specific train/eval sets. Apache-2.0.
 - [cocodataset/cocoapi](https://github.com/cocodataset/cocoapi) - pycocotools: the reference mAP / AP implementation for detection eval.

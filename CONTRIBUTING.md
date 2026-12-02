@@ -30,4 +30,4 @@ Any performance metric (mAP, F1, etc.) needs a source link and a date. If you ca
 3. Verify the link(s) as above.
 4. Open a PR describing what you added and how you verified it.
 
-⭐ picks are the maintainer's opinion. Propose one in your PR and make the case, but the star is editorial.
+(pick) marks are the maintainer's opinion. Propose one in your PR and make the case, but the pick is editorial.
