@@ -41,7 +41,7 @@ Maintained by [Di Hu](https://github.com/di-omics).
 
 ## Real-Time Detection
 
-- (pick) [roboflow/rf-detr](https://github.com/roboflow/rf-detr) - real-time DETR from Roboflow; transformer accuracy at YOLO speed, **Apache-2.0** (no AGPL strings). My default when detection ships into a product.
+- (pick) [roboflow/rf-detr](https://github.com/roboflow/rf-detr) - real-time DETR from Roboflow; transformer accuracy at YOLO speed. The `rfdetr` package (`pip install rfdetr`) and its Nano to Large detectors are **Apache-2.0** (no AGPL strings); the Atto, Femto, Pico, XL and 2XL detectors come in `rfdetr[plus]` under Roboflow's PML 1.0, where commercial self-hosting needs an Enterprise add-on. My default when detection ships into a product.
 - [lyuwenyu/RT-DETR](https://github.com/lyuwenyu/RT-DETR) - the original real-time DETR; end-to-end, NMS-free. Apache-2.0.
 - [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) - YOLO26 and friends; fastest path to a working detector, but **AGPL-3.0** - license-check before shipping.
 - [THU-MIG/yolov10](https://github.com/THU-MIG/yolov10) - NMS-free YOLO, lower latency. AGPL-3.0.
