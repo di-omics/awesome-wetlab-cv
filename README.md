@@ -43,7 +43,7 @@ Maintained by [Di Hu](https://github.com/di-omics).
 
 - (pick) [roboflow/rf-detr](https://github.com/roboflow/rf-detr) - real-time DETR from Roboflow; transformer accuracy at YOLO speed, **Apache-2.0** (no AGPL strings). My default when detection ships into a product.
 - [lyuwenyu/RT-DETR](https://github.com/lyuwenyu/RT-DETR) - the original real-time DETR; end-to-end, NMS-free. Apache-2.0.
-- [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) - YOLO11 and friends; fastest path to a working detector, but **AGPL-3.0** - license-check before shipping.
+- [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) - YOLO26 and friends; fastest path to a working detector, but **AGPL-3.0** - license-check before shipping.
 - [THU-MIG/yolov10](https://github.com/THU-MIG/yolov10) - NMS-free YOLO, lower latency. AGPL-3.0.
 - [WongKinYiu/yolov9](https://github.com/WongKinYiu/yolov9) - programmable gradient information; strong accuracy. GPL-3.0.
 - [meituan/YOLOv6](https://github.com/meituan/YOLOv6) - industrial-tuned single-stage detector. GPL-3.0.
